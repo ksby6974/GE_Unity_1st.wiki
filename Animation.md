@@ -1,4 +1,4 @@
-믹사모
+믹사모 픽사베이
 
 Window - Animation - Animation paramter
 
