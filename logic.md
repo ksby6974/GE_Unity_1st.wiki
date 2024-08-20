@@ -1,20 +1,22 @@
-### 초기화
+# 초기화
 
-Awake()
+### Awake()
+보통 컴포넌트 호출
 
-OnEnable()
+### OnEnable()
 
-Start()
+### Start()
+보통 초기화
 
-### 물리
-Fixed Update()
+# 물리
+### Fixed Update()
 
-### 게임 로직
-Update()
+# 게임 로직
+### Update()
 
-Late Update()
+### Late Update()
 
-### 삭제
-OnDisable()
+# 삭제
+### OnDisable()
 
-OnDestroy()
+### OnDestroy()
