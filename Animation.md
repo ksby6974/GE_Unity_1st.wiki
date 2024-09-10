@@ -1,4 +1,4 @@
-믹사모 픽사베이 스케치팩
+믹사모 픽사베이 스케치팹
 
 Window - Animation - Animation paramter
 
