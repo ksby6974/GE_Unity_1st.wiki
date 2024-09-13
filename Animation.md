@@ -1,4 +1,4 @@
-믹사모 픽사베이 스케치팹
+믹사모 픽사베이 스케치팹 스프라이트리소스
 
 Window - Animation - Animation paramter
 
