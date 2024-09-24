@@ -2,7 +2,7 @@
 함수 중간에 끼어들어 동작할 수 있는 함수.
 
 ### StartCoroutine(function())
-코루틴 시작
+코루틴 시작. 각각 별개로 작동.
 
 ### StartCoroutine("function name")
 코루틴 시작. 함수명으로 검색하는 시간이 있어 성능 저하 발생.
